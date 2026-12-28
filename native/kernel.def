@@ -1,0 +1,14 @@
+LIBRARY kernel32.dll
+EXPORTS
+GetModuleFileNameW
+GetTempPathW
+DeleteFileW
+CreateFileW
+SetFilePointer
+ReadFile
+WriteFile
+GetFileSizeEx
+VirtualFree
+VirtualAlloc
+CloseHandle
+ExitProcess

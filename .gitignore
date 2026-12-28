@@ -1,0 +1,8 @@
+node_modules/
+dist/
+exports/
+test-results/
+clang-wasm-*.zip
+native/*.lib
+native/*.o
+native/*.obj

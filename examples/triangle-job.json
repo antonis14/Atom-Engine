@@ -1,0 +1,34 @@
+{
+  "template": "Modelo",
+  "operations": [
+    {
+      "op": "add",
+      "tipo": "prisma",
+      "props": {
+        "nome": "Triângulo com base",
+        "cor": "#ef883b",
+        "dim": [
+          2.6,
+          2.25,
+          1.15
+        ],
+        "pos": [
+          0,
+          1.125,
+          0
+        ],
+        "rot": [
+          0,
+          9,
+          0
+        ],
+        "bevel": 0.04
+      }
+    }
+  ],
+  "formats": [
+    "glb",
+    "png",
+    "json"
+  ]
+}

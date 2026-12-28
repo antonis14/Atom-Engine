@@ -1,0 +1,134 @@
+{
+  "template": "3D",
+  "operations": [
+    {
+      "op": "add",
+      "tipo": "malha",
+      "props": {
+        "nome": "Lâmina",
+        "mesh": {
+          "v": [
+            -0.5,
+            0,
+            0,
+            0.5,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          "f": [
+            0,
+            1,
+            2
+          ],
+          "uv": [
+            0,
+            0,
+            1,
+            0,
+            0.5,
+            1
+          ]
+        },
+        "skin": {
+          "bones": [
+            {
+              "name": "Base",
+              "parent": -1,
+              "pos": [
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "name": "Ponta",
+              "parent": 0,
+              "pos": [
+                0,
+                0.25,
+                0
+              ]
+            }
+          ],
+          "indices": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "weights": [
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "slerp": true
+      }
+    },
+    {
+      "op": "material",
+      "nodes": [
+        {
+          "op": "color",
+          "value": "#097285"
+        },
+        {
+          "op": "color",
+          "value": "#b6ffce"
+        },
+        {
+          "op": "checker",
+          "a": 0,
+          "b": 1,
+          "scale": 6
+        },
+        {
+          "op": "surface",
+          "color": 2
+        }
+      ]
+    },
+    {
+      "op": "keyframe",
+      "time": 0
+    },
+    {
+      "op": "pose",
+      "angles": {
+        "Ponta": [
+          0,
+          0,
+          55
+        ]
+      }
+    },
+    {
+      "op": "keyframe",
+      "time": 1
+    }
+  ],
+  "formats": [
+    "json",
+    "glb"
+  ]
+}

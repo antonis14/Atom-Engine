@@ -1,0 +1,78 @@
+{
+  "template": "Modelo",
+  "operations": [
+    {
+      "op": "add",
+      "tipo": "cubo",
+      "props": {
+        "nome": "Bloco",
+        "bevel": 0
+      }
+    },
+    {
+      "op": "convert"
+    },
+    {
+      "op": "subdivide"
+    },
+    {
+      "op": "material",
+      "nodes": [
+        {
+          "op": "color",
+          "value": "#29a6ac"
+        },
+        {
+          "op": "color",
+          "value": "#184388"
+        },
+        {
+          "op": "mix",
+          "a": 0,
+          "b": 1,
+          "factor": 0.4
+        },
+        {
+          "op": "surface",
+          "color": 2,
+          "metal": 0.3,
+          "rough": 0.35
+        }
+      ]
+    },
+    {
+      "op": "keyframe",
+      "time": 0
+    },
+    {
+      "op": "set",
+      "props": {
+        "pos": [
+          0,
+          2,
+          0
+        ],
+        "rot": [
+          0,
+          135,
+          0
+        ],
+        "efeito": "faíscas",
+        "fxWind": [
+          0.3,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "op": "keyframe",
+      "time": 1
+    }
+  ],
+  "formats": [
+    "glb",
+    "json",
+    "png"
+  ]
+}
